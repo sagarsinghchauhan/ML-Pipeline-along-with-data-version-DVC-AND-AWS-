@@ -122,7 +122,7 @@ def main():
         # params = load_params('params.yaml')['model_building']
         params = {
             'n_estimators' : 25,
-            'random_state' : 2
+            'random_state' :2
         }
         train_data = load_data('./data/processed/train_tfidf.csv')
         X_train = train_data.iloc[:, :-1].values
